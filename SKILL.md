@@ -5,7 +5,7 @@ description: Cleans up first names on an email list so nobody gets "Hey PENELOPE
 
 # Name Fixer
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=name-fixer).
 
 A first name in an email only works when it looks right. This finds the ones that don't, suggests a fix, and leaves everyone else alone.
 
